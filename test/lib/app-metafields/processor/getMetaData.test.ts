@@ -448,7 +448,7 @@ describe('getMetaData', () => {
 				'<meta name="twitter:title" data-th-attr="content=${title}">\n' +
 				'<meta name="twitter:description" data-th-attr="content=${description}">\n' +
 				'<th:block data-th-if="${twitterImageUrl}">\n' +
-				'<meta name="twitter:image:src" data-th-attr="content=${twitterImageUrl}">\n' +
+				'<meta name="twitter:image" data-th-attr="content=${twitterImageUrl}">\n' +
 				'</th:block>\n' +
 				'<meta name="twitter:site" data-th-attr="content=${twitterUserName}">\n' +
 				'</th:block>\n' +
@@ -522,7 +522,7 @@ describe('getMetaData', () => {
 				'<meta name="twitter:title" data-th-attr="content=${title}">\n' +
 				'<meta name="twitter:description" data-th-attr="content=${description}">\n' +
 				'<th:block data-th-if="${twitterImageUrl}">\n' +
-				'<meta name="twitter:image:src" data-th-attr="content=${twitterImageUrl}">\n' +
+				'<meta name="twitter:image" data-th-attr="content=${twitterImageUrl}">\n' +
 				'</th:block>\n' +
 				'<meta name="twitter:site" data-th-attr="content=${twitterUserName}">\n' +
 				'</th:block>\n' +
